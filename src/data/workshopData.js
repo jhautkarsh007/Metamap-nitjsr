@@ -20,7 +20,7 @@ export const WORKSHOP_DETAILS = {
     department: "Department of Metallurgical and Materials Engineering",
     shortDept: "Dept. of MME",
     institute: "National Institute of Technology Jamshedpur",
-    inCollaborationWith: "IIM Students Chapter of NIT Jamshedpur"
+    inCollaborationWith: "IIM Jamshedpure chapter and IIM Students Chapter of NIT Jamshedpur"
   },
   registrationFormUrl: "https://forms.gle/cFHKjGLonNiXDJx2A",
   websiteUrl: "https://metamap-nitjsr.vercel.app/",
