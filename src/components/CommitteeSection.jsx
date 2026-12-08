@@ -104,7 +104,7 @@ export default function CommitteeSection() {
           </div>
         </div>
 
-        {/* Workshop Convenors & Coordinators */}
+        {/* Workshop Convenors & Organising Secretaries */}
         <div className="mb-16 space-y-12">
           {/* CONVENORS */}
           <div>
@@ -168,14 +168,14 @@ export default function CommitteeSection() {
             </div>
           </div>
 
-          {/* COORDINATORS */}
+          {/* ORGANISING SECRETARIES */}
           <div>
             <div className="text-center mb-8">
               <span className="text-blue-700 font-extrabold text-xs uppercase tracking-widest bg-blue-50 px-3.5 py-1 rounded-full border border-blue-200">
                 Operational & Academic Coordination
               </span>
               <h3 className="text-2xl font-black text-slate-900 mt-2 font-serif uppercase tracking-tight">
-                COORDINATORS
+                ORGANISING SECRETARIES
               </h3>
             </div>
 

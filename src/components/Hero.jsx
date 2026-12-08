@@ -66,7 +66,25 @@ export default function Hero({ onOpenBrochure }) {
             Department of Metallurgical and Materials Engineering
           </h3>
 
-          <p className="text-amber-400 font-medium text-xs sm:text-base italic">
+          <div className="pt-1 flex flex-col items-center gap-2">
+            <div className="inline-flex items-center gap-3 bg-white/95 text-slate-900 px-4 py-2 rounded-2xl shadow-lg border border-amber-400/50">
+              <img
+                src="/assets/iim_students_chapter_logo.jpg"
+                alt="IIM Students Chapter of NIT Jamshedpur Logo"
+                className="h-9 sm:h-11 w-auto object-contain rounded-md"
+              />
+              <div className="text-left border-l border-slate-200 pl-3">
+                <span className="block text-[10px] uppercase tracking-wider font-extrabold text-amber-600">
+                  In association with
+                </span>
+                <span className="block text-xs sm:text-sm font-black text-blue-950 leading-tight">
+                  {WORKSHOP_DETAILS.organizer.inCollaborationWith}
+                </span>
+              </div>
+            </div>
+          </div>
+
+          <p className="text-amber-400 font-medium text-xs sm:text-base italic pt-1">
             Presents A 5-Day workshop on
           </p>
         </div>

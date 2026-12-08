@@ -124,7 +124,7 @@ export default function BrochureModal({ isOpen, onClose }) {
               </button>
             )}
             <span className="text-[11px] text-slate-500 font-mono hidden md:inline">
-              Document: METAMAP_2027_Brochure.pdf (982 KB)
+              Document: METAMAP_2027_Brochure.pdf
             </span>
           </div>
         </div>
@@ -246,8 +246,12 @@ export default function BrochureModal({ isOpen, onClose }) {
                     <h3 className="text-sm font-bold text-amber-700 uppercase tracking-wide">
                       Department of Metallurgical and Materials Engineering
                     </h3>
+                    <p className="text-xs font-semibold text-blue-900">
+                      In association with {WORKSHOP_DETAILS.organizer.inCollaborationWith}
+                    </p>
                     <p className="text-xs text-slate-500">Presents A 5-Day workshop on</p>
                   </div>
+                  <img src="/assets/iim_students_chapter_logo.jpg" alt="IIM Students Chapter of NIT Jamshedpur Logo" className="h-14 w-auto object-contain rounded-lg border border-slate-200 hidden sm:block" />
                 </div>
 
                 <div className="inline-block px-5 py-1 rounded-full border-2 border-blue-600 bg-blue-50 text-blue-950 font-serif font-black text-xl">
@@ -380,7 +384,7 @@ export default function BrochureModal({ isOpen, onClose }) {
                     <p className="text-[10px] text-slate-600">Asst. Profs, DMME</p>
                   </div>
                   <div>
-                    <p className="text-[10px] font-bold uppercase text-slate-500">Coordinators</p>
+                    <p className="text-[10px] font-bold uppercase text-slate-500">Organising Secretaries</p>
                     <p className="font-bold text-slate-900 mt-0.5">Dr. Prakash Sarkar & Dr. Jichil Majhi</p>
                     <p className="text-[10px] text-slate-600">Asst. Profs, DMME</p>
                   </div>

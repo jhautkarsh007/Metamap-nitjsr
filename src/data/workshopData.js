@@ -20,7 +20,7 @@ export const WORKSHOP_DETAILS = {
     department: "Department of Metallurgical and Materials Engineering",
     shortDept: "Dept. of MME",
     institute: "National Institute of Technology Jamshedpur",
-    inCollaborationWith: "The Indian Institute of Metals (IIM), Jamshedpur Chapter"
+    inCollaborationWith: "IIM Students Chapter of NIT Jamshedpur"
   },
   registrationFormUrl: "https://forms.gle/cFHKjGLonNiXDJx2A",
   websiteUrl: "https://metamap-nitjsr.vercel.app/",
@@ -82,7 +82,7 @@ export const ABOUT_TEXTS = {
   department: {
     title: "About the Department",
     heading: "Department of Metallurgical and Materials Engineering",
-    description: "Established in 1960 as one of the institute's four foundational branches (originally under RIT), the department evolved its curriculum in 1995 to formally unite traditional metallurgy with materials engineering. Situated in Jamshedpur's mineral-rich industrial hub, it specializes in key areas such as Materials and Foundry Technology, Iron and Steelmaking, Nanotechnology, and Mineral Benefaction. Supported by modern experimental and computational facilities, its research spans physical metallurgy, hydrometallurgy, process metallurgy, and mineral characterization. Leveraging deep ties with major industry leaders like Tata Steel, Vedanta, Hindalco, and JSW, the department consistently delivers strong placement outcomes and top national academic recognitions, including outstanding performers in GATE.",
+    description: "Established in 1960 as one of the institute's four foundational branches (originally under RIT), the department evolved its curriculum in 1995 to formally unite traditional metallurgy with materials engineering. Situated in Jamshedpur's mineral-rich industrial hub, it specializes in key areas such as Materials and Foundry Technology, Iron and Steelmaking, Nanotechnology, and Mineral Benefaction. Supported by modern experimental and computational facilities, its research spans physical metallurgy, hydrometallurgy, process metallurgy, and mineral characterization. Leveraging deep ties with major industry leaders like Tata Steel, JSW, etc., the department consistently delivers strong placement outcomes and top national academic recognitions.",
     specializations: [
       "Materials and Foundry Technology",
       "Iron and Steelmaking",
@@ -90,7 +90,7 @@ export const ABOUT_TEXTS = {
       "Mineral Benefaction & Extractive Metallurgy",
       "Physical & Computational Metallurgy"
     ],
-    industryTies: ["Tata Steel", "Vedanta", "Hindalco", "JSW", "CSIR-NML"]
+    industryTies: ["Tata Steel", "JSW", "CSIR-NML", "DMRL"]
   }
 };
 
@@ -101,7 +101,7 @@ export const WHO_AND_WHY = {
     "Students of all Departments"
   ],
   whyAttend: [
-    "Learn from industry experts and lecturers",
+    "Learn from experts and industry persons",
     "Gain knowledge with real-world applications",
     "Networking with professionals in the field"
   ]
@@ -116,21 +116,21 @@ export const KEY_FEATURES = [
   },
   {
     id: 2,
-    title: "Live Demonstrations",
-    description: "Hands-on microstructural assessment, characterization tools, and data interpretation.",
-    icon: "FlaskConical"
-  },
-  {
-    id: 3,
     title: "Cutting-Edge Research",
     description: "Recent breakthroughs in novel alloy design, high-entropy systems, and metallic glasses.",
     icon: "Cpu"
   },
   {
-    id: 4,
+    id: 3,
     title: "Industry Insights",
     description: "Real-world manufacturing, structural integrity, and failure analysis case studies.",
     icon: "Factory"
+  },
+  {
+    id: 4,
+    title: "Live-demonstrations",
+    description: "Hands-on microstructural assessment, characterization tools, and data interpretation.",
+    icon: "FlaskConical"
   },
   {
     id: 5,
@@ -141,7 +141,7 @@ export const KEY_FEATURES = [
   {
     id: 6,
     title: "Real-World Applications",
-    description: "Translation of microstructural design to durable, energy-efficient, and green engineering components.",
+    description: "Translation of microstructural design to durable, energy-efficient, and engineering components.",
     icon: "ShieldCheck"
   }
 ];
@@ -152,10 +152,10 @@ export const COURSE_MODULES = [
     moduleNumber: "MODULE-I",
     title: "DESIGN: ADVANCED ALLOYS",
     topics: [
-      "High-Entropy & Complex Concentrated Alloys",
+      "Lightweight & Next-Gen Alloy Design",
+      "High entropy & Complex Concentrated Alloys",
       "Advanced High-Strength & Microalloyed Steels",
-      "Metallic Glasses & Amorphous Alloys",
-      "Lightweight & Next-Gen Alloy Design"
+      "Metallic Glasses & Amorphous Alloy"
     ]
   },
   {
@@ -166,7 +166,7 @@ export const COURSE_MODULES = [
       "Thermomechanical Processing & Heat Treatment",
       "Additive Manufacturing of Alloys",
       "Severe Plastic Deformation & Grain Refinement",
-      "Process–Structure–Property Relationships"
+      "Process-Structure-Property Relationships"
     ]
   },
   {
@@ -185,10 +185,11 @@ export const COURSE_MODULES = [
     moduleNumber: "MODULE-IV",
     title: "DELIVER: PERFORMANCE & FAILURE",
     topics: [
-      "Strength–Ductility & Deformation Mechanisms",
+      "Strength-Ductility & Deformation Mechanisms",
       "Fatigue, Creep, Fracture & Hydrogen Embrittlement",
-      "Damage & Defect Quantification through NDT&E",
-      "Industrial Failure Case Studies"
+      "Damage & Defect Quantification",
+      "Industrial Failure Case Studies",
+      "Corrosion and surface degradation"
     ]
   },
   {
@@ -198,8 +199,7 @@ export const COURSE_MODULES = [
     topics: [
       "CALPHAD, Phase-Field & Crystal Plasticity Modelling",
       "Machine Learning & Materials Informatics",
-      "Simulation for Structural Integrity Assessment",
-      "Green Steel, Recycling & Energy Materials"
+      "Simulation for Structural Integrity Assessment"
     ]
   }
 ];
@@ -251,7 +251,7 @@ export const COMMITTEE = {
   coordinators: [
     {
       name: "Dr. Prakash Sarkar",
-      role: "Coordinator",
+      role: "Organising Secretary",
       designation: "Assistant Professor",
       department: "Dept. of Metallurgical and Materials Engineering",
       institution: "NIT Jamshedpur",
@@ -261,7 +261,7 @@ export const COMMITTEE = {
     },
     {
       name: "Dr. Jichil Majhi",
-      role: "Coordinator",
+      role: "Organising Secretary",
       designation: "Assistant Professor",
       department: "Dept. of Metallurgical and Materials Engineering",
       institution: "NIT Jamshedpur",
@@ -289,12 +289,12 @@ export const COMMITTEE = {
 
 export const REGISTRATION_FEES = [
   {
-    category: "External academia (B.Tech.)",
+    category: "External academia (B.Tech./Diploma)",
     fee: "₹295 (GST included)",
     feeAmount: 295,
     highlighted: false,
-    badge: "B.Tech.",
-    description: "Undergraduate students from external academic institutions."
+    badge: "B.Tech. / Diploma",
+    description: "Undergraduate and diploma students from external academic institutions."
   },
   {
     category: "External academia (M.Tech./Ph.D.)",
@@ -305,17 +305,17 @@ export const REGISTRATION_FEES = [
     description: "Postgraduates and doctoral research scholars from external institutes."
   },
   {
-    category: "External academia (Faculties from institutes)",
-    fee: "INR 590 (GST included)",
+    category: "External academia (Faculties)",
+    fee: "₹590 (GST included)",
     feeAmount: 590,
     highlighted: false,
-    badge: "Faculty",
+    badge: "Faculties",
     description: "Faculty members from external engineering and technological institutions."
   },
   {
-    category: "Industry / Laboratory",
-    fee: "₹1,180 (GST included)",
-    feeAmount: 1180,
+    category: "Industry/Laboratory",
+    fee: "₹5,310 (GST included)",
+    feeAmount: 5310,
     highlighted: false,
     badge: "Industry / Lab",
     description: "Engineers, scientists, and professionals from industry & R&D laboratories."
@@ -344,116 +344,100 @@ export const CERTIFICATION_NOTE = "Participants who complete the course receive 
 
 export const SPEAKERS = [
   {
-    name: "Dr. Soumitra Tarafder",
-    designation: "Professor of Practice",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Structure-Property Relationships & Structural Integrity Assessment",
-    image: "/assets/speaker_soumitra_tarafder.png"
+    name: "Dr. Jayanta Das",
+    institution: "IIT Kharagpur",
+    category: "IITs",
+    image: "/assets/Speakers/Jayanta Das.jpeg"
   },
   {
-    name: "Dr. Indranil Chattoraj",
-    designation: "Former Director",
-    institution: "CSIR-NML, Jamshedpur",
+    name: "Dr. Neetu",
+    institution: "IIT Patna",
+    category: "IITs",
+    image: "/assets/Speakers/Dr.Neetu.jpeg"
+  },
+  {
+    name: "Dr. Rajasekhar Reddy",
+    institution: "VNIT Nagpur",
+    category: "NITs",
+    image: "/assets/Speakers/Dr. Rajasekhar Reddy.jpeg"
+  },
+  {
+    name: "Dr. Aditya Ranjan Prakash",
+    institution: "Tata Steel",
+    category: "Industry",
+    image: "/assets/Speakers/Dr Aditya Ranjan Prakash.jpeg"
+  },
+  {
+    name: "Dr. Sairam K. Malladi",
+    institution: "IIT Hyderabad (IITH)",
+    category: "IITs",
+    image: "/assets/Speakers/Dr. Sairam K. Malladi.jpeg"
+  },
+  {
+    name: "Dr. Niraj Mohan Chawake",
+    institution: "IIT Kanpur",
+    category: "IITs",
+    image: "/assets/Speakers/Dr Niraj Mohan Chawake.jpeg"
+  },
+  {
+    name: "Dr. Arnab Sarkar",
+    institution: "NIT Rourkela",
+    category: "NITs",
+    image: "/assets/Speakers/Dr Arnab Sarkar.jpeg"
+  },
+  {
+    name: "Dr. Barnasree Chanda",
+    institution: "CSIR-CGCRI",
     category: "R&D Institute",
-    topic: "Surface Degradation Mechanisms, High-Temperature Oxidation & Corrosion",
-    image: "/assets/speaker_indranil_chattoraj.png"
+    image: "/assets/Speakers/Dr Barnasree Chanda.jpeg"
   },
   {
-    name: "Dr. Manish Roy",
-    designation: "Professor of Practice",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Advanced Surface Engineering, Tribology & Wear Resistance",
-    image: "/assets/speaker_manish_roy.png"
+    name: "Dr. Santhosh Banoth",
+    institution: "NIT Surathkal",
+    category: "NITs",
+    image: "/assets/Speakers/Dr Santosh Banoth.jpeg"
   },
   {
-    name: "Dr. Amritendu Mukhopadhyay",
-    designation: "Senior Scientist",
-    institution: "DMRL, Hyderabad",
-    category: "Defense R&D",
-    topic: "Novel Metallic Alloys and Superalloys for Defense & Strategic Systems",
-    image: "/assets/speaker_amritendu_mukhopadhyay.png"
-  },
-  {
-    name: "Dr. Anushree Dutta",
-    designation: "Assistant Professor & Convenor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Advanced Microstructural Characterization & Quantitative Phase Analysis",
-    image: "/assets/speaker_anushree_dutta.png"
-  },
-  {
-    name: "Dr. Amit Patel",
-    designation: "Assistant Professor & Convenor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Computational Metallurgy, Microstructural Simulation & FEM Modeling",
-    image: "/assets/speaker_amit_patel.png"
-  },
-  {
-    name: "Dr. Amitava Mitra",
-    designation: "Former Chief Scientist",
-    institution: "CSIR-NML, Jamshedpur",
+    name: "Dr. Parijat Pallab Jana",
+    institution: "CSIR-NIIST",
     category: "R&D Institute",
-    topic: "Electromagnetic & Advanced NDT&E Protocols for Defect Quantification",
-    image: "/assets/speaker_amitava_mitra.png"
+    image: "/assets/Speakers/Dr. Parijat Pallab Jena.jpeg"
   },
   {
-    name: "Mr. S. Balamurugan",
-    designation: "Head, NDTSR Group",
-    institution: "Tata Steel, Jamshedpur",
-    category: "Industry Leader",
-    topic: "Industrial Failure Analysis & In-service Inspection in Steel Manufacturing",
-    image: "/assets/speaker_s_balamurugan.png"
+    name: "Dr. Ganguly",
+    institution: "NIT Raipur",
+    category: "NITs",
+    image: "/assets/Speakers/Dr.Ganguli.jpeg"
   },
   {
-    name: "Prof. Ashok Kumar",
-    designation: "Professor & Dean Student Welfare",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Material Damage Mechanisms and Quantification of Fracture Resistance",
-    image: "/assets/committee_ashok_kumar.png"
+    name: "Dr. Shweta Shukla",
+    institution: "NIT Rourkela",
+    category: "NITs",
+    image: "/assets/Speakers/Dr . Shweta Shukla.jpeg"
   },
   {
-    name: "Dr. Sanjay K. Vajpai",
-    designation: "Assistant Professor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Severe Plastic Deformation and Ultrafine-Grained Materials",
-    image: "/assets/speaker_sanjay_k_vajpai.png"
+    name: "Dr. Soumitra Dinda",
+    institution: "NIT Rourkela",
+    category: "NITs",
+    image: "/assets/Speakers/Dr Soumitra Dinda.jpeg"
   },
   {
-    name: "Dr. Poulami Maji",
-    designation: "Assistant Professor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Electron Microscopy & Characterization of Damaged Metallic Microstructures",
-    image: "/assets/speaker_poulomi_maji.png"
+    name: "Dr. Sandhya Verma",
+    institution: "MNIT Jaipur",
+    category: "NITs",
+    image: "/assets/Speakers/Dr. Sandhya verma.jpeg"
   },
   {
-    name: "Dr. Ram Krishna",
-    designation: "Assistant Professor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "Machine Learning and IoT in Microstructural Assessment & Performance",
-    image: "/assets/committee_ram_krishna.png"
+    name: "Dr. Biplab Hazra",
+    institution: "Labindia Instruments Pvt. Ltd.",
+    category: "Industry",
+    image: "/assets/Speakers/Dr Biplab hazra.jpeg"
   },
   {
-    name: "Dr. Aravind Gali",
-    designation: "Assistant Professor",
-    institution: "DMME, NIT Jamshedpur",
-    category: "Academic / NIT",
-    topic: "High-Entropy Alloys: Microstructural Design and Mechanical Behavior",
-    image: "/assets/committee_aravind_gali.png"
-  },
-  {
-    name: "Dr. S. Sivaprasad",
-    designation: "Scientist-G, Mat. Engg. Div.",
-    institution: "CSIR-NML, Jamshedpur",
-    category: "R&D Institute",
-    topic: "Fatigue, Fracture Mechanics & Life Prediction under Cyclic Loads",
-    image: "/assets/speaker_s_sivaprasad.png"
+    name: "Dr. Abhilash Gunti",
+    institution: "MNIT Bhopal",
+    category: "NITs",
+    image: "/assets/Speakers/Dr. Abhilash Gunti.jpeg"
   }
 ];
 
@@ -685,7 +669,7 @@ export const SCHEDULE = [
       {
         time: "03:00 PM - 04:30 PM",
         topic: "Valedictory Ceremony, Feedback Session & Distribution of Certificates",
-        speaker: "Director, Deans, HOD MME, Convenors & Coordinators",
+        speaker: "Director, Deans, HOD MME, Convenors & Organising Secretaries",
         type: "ceremony"
       },
       {

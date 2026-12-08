@@ -6,7 +6,7 @@
   "scripts": {
     "dev": "vite",
     "generate-pdf": "node scripts/generate-brochure-pdf.js",
-    "build": "node scripts/generate-brochure-pdf.js && vite build",
+    "build": "vite build",
     "lint": "oxlint",
     "preview": "vite preview"
   },

@@ -31,7 +31,7 @@ export default function VenueContact() {
             CONTACT US & VENUE
           </h2>
           <p className="text-slate-600 text-sm sm:text-base mt-2">
-            Reach out to the Workshop Convenors & Coordinators for any registration, accommodation, or logistical queries.
+            Reach out to the Workshop Convenors & Organising Secretaries for any registration, accommodation, or logistical queries.
           </p>
           <div className="w-20 h-1.5 bg-amber-500 mx-auto mt-4 rounded-full" />
         </div>
@@ -72,14 +72,14 @@ export default function VenueContact() {
               </div>
             </div>
 
-            {/* COORDINATORS Block */}
+            {/* ORGANISING SECRETARIES Block */}
             <div className="bg-white border-2 border-amber-100 rounded-3xl p-6 shadow-sm space-y-5">
               <div className="border-b border-amber-100 pb-3 flex items-center justify-between">
                 <span className="font-serif font-black text-lg text-amber-950 uppercase tracking-wider">
-                  COORDINATORS
+                  ORGANISING SECRETARIES
                 </span>
                 <span className="text-[10px] font-bold uppercase bg-amber-50 text-amber-800 px-2.5 py-1 rounded-full">
-                  Program Coordinators
+                  Workshop Coordination
                 </span>
               </div>
 

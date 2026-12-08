@@ -43,7 +43,7 @@ export default function ObjectivesAreas() {
           </p>
 
           <p className="text-slate-400 text-xs sm:text-sm mt-2 max-w-2xl mx-auto">
-            A comprehensive 5-stage pedagogical blueprint bridging atomic-level alloy design to industrial failure prevention and green sustainability.
+            A comprehensive 5-stage pedagogical blueprint bridging atomic-level alloy design, processing, characterization, and failure analysis to computational modelling.
           </p>
 
           <div className="w-24 h-1.5 bg-gradient-to-r from-amber-400 to-amber-600 mx-auto mt-4 rounded-full" />

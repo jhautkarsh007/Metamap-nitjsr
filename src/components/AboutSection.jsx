@@ -34,7 +34,7 @@ export default function AboutSection() {
             About METAMAP 2027 & Host Institution
           </h2>
           <p className="text-slate-600 text-sm sm:text-base mt-2">
-            Organized by the Department of Metallurgical and Materials Engineering at National Institute of Technology Jamshedpur.
+            Organized by the Department of Metallurgical and Materials Engineering at National Institute of Technology Jamshedpur in association with {WORKSHOP_DETAILS.organizer.inCollaborationWith}.
           </p>
           <div className="w-20 h-1.5 bg-gradient-to-r from-amber-500 to-amber-600 mx-auto mt-4 rounded-full" />
         </div>
@@ -166,6 +166,20 @@ export default function AboutSection() {
                     ))}
                   </ul>
                 </div>
+
+                {/* In Association With */}
+                <div className="bg-white border border-slate-200/90 rounded-2xl p-5 shadow-sm flex items-center justify-between gap-4">
+                  <div>
+                    <p className="text-[11px] text-amber-700 font-extrabold uppercase tracking-wider">In association with</p>
+                    <p className="font-bold text-slate-900 text-sm mt-0.5">IIM Students Chapter of NIT Jamshedpur</p>
+                    <p className="text-xs text-slate-500 mt-0.5">The Indian Institute of Metals</p>
+                  </div>
+                  <img
+                    src="/assets/iim_students_chapter_logo.jpg"
+                    alt="IIM Students Chapter of NIT Jamshedpur"
+                    className="h-14 w-auto object-contain rounded-lg border border-slate-100 flex-shrink-0"
+                  />
+                </div>
               </div>
             </div>
           </div>
@@ -264,13 +278,13 @@ export default function AboutSection() {
                 </div>
               </div>
 
-              <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs flex items-center justify-between">
+              <div className="bg-white border border-slate-200 rounded-2xl p-5 shadow-xs flex items-center justify-between gap-4">
                 <div>
-                  <p className="text-xs text-slate-500 font-semibold uppercase">Collaboration</p>
-                  <p className="font-bold text-slate-800 text-sm">The Indian Institute of Metals (IIM)</p>
-                  <p className="text-xs text-blue-600 font-medium">Jamshedpur Chapter</p>
+                  <p className="text-xs text-amber-700 font-bold uppercase">In Association With</p>
+                  <p className="font-bold text-slate-800 text-sm">IIM Students Chapter</p>
+                  <p className="text-xs text-blue-600 font-medium">NIT Jamshedpur</p>
                 </div>
-                <img src="/assets/iim_logo.png" alt="IIM Logo" className="w-14 h-14 object-contain" />
+                <img src="/assets/iim_students_chapter_logo.jpg" alt="IIM Students Chapter of NIT Jamshedpur Logo" className="h-14 w-auto object-contain rounded-md" />
               </div>
             </div>
           </div>

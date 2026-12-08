@@ -29,8 +29,20 @@ export default function Footer() {
             </div>
 
             <p className="text-xs text-slate-400 leading-relaxed text-justify">
-              A 5-Day Workshop on <em>{WORKSHOP_DETAILS.shortTitle}</em> ({WORKSHOP_DETAILS.acronym}). Organized by Department of Metallurgical and Materials Engineering, NIT Jamshedpur in collaboration with The Indian Institute of Metals (IIM), Jamshedpur Chapter.
+              A 5-Day Workshop on <em>{WORKSHOP_DETAILS.shortTitle}</em> ({WORKSHOP_DETAILS.acronym}). Organized by Department of Metallurgical and Materials Engineering, NIT Jamshedpur in association with {WORKSHOP_DETAILS.organizer.inCollaborationWith}.
             </p>
+
+            <div className="inline-flex items-center gap-3 bg-white/95 text-slate-900 px-3 py-2 rounded-xl border border-slate-700 shadow-sm">
+              <img
+                src="/assets/iim_students_chapter_logo.jpg"
+                alt="IIM Students Chapter of NIT Jamshedpur"
+                className="h-9 w-auto object-contain rounded"
+              />
+              <div className="text-[11px] leading-tight border-l border-slate-200 pl-2.5">
+                <span className="block font-bold text-amber-700 uppercase text-[9px] tracking-wider">In association with</span>
+                <span className="block font-extrabold text-slate-900">IIM Students Chapter of NIT Jamshedpur</span>
+              </div>
+            </div>
 
             <div className="pt-1 flex flex-col gap-1.5 text-xs text-slate-400">
               <span className="flex items-center gap-2 text-amber-400 font-medium">
@@ -86,9 +98,9 @@ export default function Footer() {
                 ))}
               </div>
 
-              {/* Coordinators */}
+              {/* Organising Secretaries */}
               <div className="bg-slate-900 p-3 rounded-xl border border-slate-800 space-y-1">
-                <p className="text-[10px] font-black uppercase tracking-wider text-blue-400">Coordinators</p>
+                <p className="text-[10px] font-black uppercase tracking-wider text-blue-400">Organising Secretaries</p>
                 {COMMITTEE.coordinators.map((c, i) => (
                   <div key={i} className="pt-1 first:pt-0">
                     <p className="font-bold text-white">{c.name} <span className="text-[10px] text-slate-400 font-normal">({c.phone})</span></p>
