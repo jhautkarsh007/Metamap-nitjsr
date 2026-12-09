@@ -407,7 +407,7 @@ export const SPEAKERS = [
     name: "Dr. Parijat Pallab Jana",
     institution: "CSIR-NIIST",
     category: "R&D Institute",
-    image: "/assets/Speakers/Dr. Parijat Pallab Jena.jpeg"
+    image: "/assets/Speakers/Dr. Parijat Pallab Jana.jpeg"
   },
   {
     name: "Dr. Shweta Shukla",
@@ -444,6 +444,36 @@ export const SPEAKERS = [
     institution: "NIT Raipur",
     category: "NITs",
     image: "/assets/Speakers/Subhas Ganguly.jpeg"
+  },
+  {
+    name: "Biraj Kumar Sahoo",
+    institution: "CSIR-NML",
+    category: "R&D Institute",
+    image: "/assets/Speakers/Biraj Kumar Sahoo.jpeg"
+  },
+  {
+    name: "Dr. Gopi Kishore Mandal",
+    institution: "CSIR-NML",
+    category: "R&D Institute",
+    image: "/assets/Speakers/Dr.Gopi Kishore Mandal.jpeg"
+  },
+  {
+    name: "Dr. Renu Kumari",
+    institution: "NIT Jamshedpur",
+    category: "NITs",
+    image: "/assets/Speakers/Dr.Renu Kumari.jpeg"
+  },
+  {
+    name: "Dr. Snehashish Tripathy",
+    institution: "CSIR-NML",
+    category: "R&D Institute",
+    image: "/assets/Speakers/Dr. Snehashish Tripathy.jpeg"
+  },
+  {
+    name: "Dr. MJNV Prasad",
+    institution: "IIT Bombay",
+    category: "IITs",
+    image: "/assets/Speakers/Dr. MJNV PRASAD.jpeg"
   }
 ];
 
