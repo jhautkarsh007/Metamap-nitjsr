@@ -446,7 +446,7 @@ export const SPEAKERS = [
     image: "/assets/Speakers/Subhas Ganguly.jpeg"
   },
   {
-    name: "Biraj Kumar Sahoo",
+    name: "Dr. Biraj Kumar Sahoo",
     institution: "CSIR-NML",
     category: "R&D Institute",
     image: "/assets/Speakers/Biraj Kumar Sahoo.jpeg"
