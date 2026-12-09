@@ -344,13 +344,13 @@ export const CERTIFICATION_NOTE = "Participants who complete the course receive 
 
 export const SPEAKERS = [
   {
-    name: "Dr. Rajesh Prasad",
+    name: "Prof. Rajesh Prasad",
     institution: "IIT Delhi",
     category: "IITs",
     image: "/assets/Speakers/Dr.Rajesh Prasad.jpeg"
   },
   {
-    name: "Dr. Jayanta Das",
+    name: "Prof. Jayanta Das",
     institution: "IIT Kharagpur",
     category: "IITs",
     image: "/assets/Speakers/Jayanta Das.jpeg"
@@ -468,13 +468,13 @@ export const SPEAKERS = [
     institution: "CSIR-NML",
     category: "R&D Institute",
     image: "/assets/Speakers/Dr. Snehashish Tripathy.jpeg"
+  },
+  {
+    name: "Prof. MJNV Prasad",
+    institution: "IIT Bombay",
+    category: "IITs",
+    image: "/assets/Speakers/Dr. MJNV PRASAD.jpeg"
   }
-  // {
-  //   name: "Dr. MJNV Prasad",
-  //   institution: "IIT Bombay",
-  //   category: "IITs",
-  //   image: "/assets/Speakers/Dr. MJNV PRASAD.jpeg"
-  // }
 ];
 
 export const SCHEDULE = [
