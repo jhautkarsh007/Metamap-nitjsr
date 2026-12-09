@@ -20,7 +20,7 @@ export const WORKSHOP_DETAILS = {
     department: "Department of Metallurgical and Materials Engineering",
     shortDept: "Dept. of MME",
     institute: "National Institute of Technology Jamshedpur",
-    inCollaborationWith: "IIM Jamshedpur chapter and IIM Students Chapter of NIT Jamshedpur"
+    inCollaborationWith: "IIM Jamshedpur chapter and IIM Students Chapter of NIT Jamshedpur  & Society of metallurgical and Materials Engineering Students (SMES) , Nit Jamshedpur"
   },
   registrationFormUrl: "https://forms.gle/cFHKjGLonNiXDJx2A",
   websiteUrl: "https://metamap-nitjsr.vercel.app/",
@@ -344,6 +344,12 @@ export const CERTIFICATION_NOTE = "Participants who complete the course receive 
 
 export const SPEAKERS = [
   {
+    name: "Dr. Rajesh Prasad",
+    institution: "IIT Delhi",
+    category: "IITs",
+    image: "/assets/Speakers/Dr.Rajesh Prasad.jpeg"
+  },
+  {
     name: "Dr. Jayanta Das",
     institution: "IIT Kharagpur",
     category: "IITs",
@@ -404,12 +410,6 @@ export const SPEAKERS = [
     image: "/assets/Speakers/Dr. Parijat Pallab Jena.jpeg"
   },
   {
-    name: "Dr. Ganguly",
-    institution: "NIT Raipur",
-    category: "NITs",
-    image: "/assets/Speakers/Dr.Ganguli.jpeg"
-  },
-  {
     name: "Dr. Shweta Shukla",
     institution: "NIT Rourkela",
     category: "NITs",
@@ -434,10 +434,16 @@ export const SPEAKERS = [
     image: "/assets/Speakers/Dr Biplab hazra.jpeg"
   },
   {
-    name: "Dr. Abhilash Gunti",
-    institution: "MNIT Bhopal",
+    name: "Anish Karmakar",
+    institution: "IIT Roorkee",
+    category: "IITs",
+    image: "/assets/Speakers/Anish Karmakar.jpeg"
+  },
+  {
+    name: "Subhas Ganguly",
+    institution: "NIT Raipur",
     category: "NITs",
-    image: "/assets/Speakers/Dr. Abhilash Gunti.jpeg"
+    image: "/assets/Speakers/Subhas Ganguly.jpeg"
   }
 ];
 
