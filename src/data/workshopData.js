@@ -356,7 +356,7 @@ export const SPEAKERS = [
     image: "/assets/Speakers/Jayanta Das.jpeg"
   },
   {
-    name: "Dr. Neetu",
+    name: "Dr. Neetu Verma",
     institution: "IIT Patna",
     category: "IITs",
     image: "/assets/Speakers/Dr.Neetu.jpeg"
