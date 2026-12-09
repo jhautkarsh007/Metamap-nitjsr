@@ -73,6 +73,12 @@ export default function Hero({ onOpenBrochure }) {
                 alt="IIM Students Chapter of NIT Jamshedpur Logo"
                 className="h-9 sm:h-11 w-auto object-contain rounded-md"
               />
+              <br />
+              <img
+                src="/assets/SMES_logo.jpg"
+                alt="SMES Logo"
+                className="h-9 sm:h-11 w-auto object-contain rounded-md"
+              />
               <div className="text-left border-l border-slate-200 pl-3">
                 <span className="block text-[10px] uppercase tracking-wider font-extrabold text-amber-600">
                   In association with
