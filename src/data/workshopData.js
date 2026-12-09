@@ -468,13 +468,13 @@ export const SPEAKERS = [
     institution: "CSIR-NML",
     category: "R&D Institute",
     image: "/assets/Speakers/Dr. Snehashish Tripathy.jpeg"
-  },
-  {
-    name: "Dr. MJNV Prasad",
-    institution: "IIT Bombay",
-    category: "IITs",
-    image: "/assets/Speakers/Dr. MJNV PRASAD.jpeg"
   }
+  // {
+  //   name: "Dr. MJNV Prasad",
+  //   institution: "IIT Bombay",
+  //   category: "IITs",
+  //   image: "/assets/Speakers/Dr. MJNV PRASAD.jpeg"
+  // }
 ];
 
 export const SCHEDULE = [
