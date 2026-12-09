@@ -20,7 +20,7 @@ export const WORKSHOP_DETAILS = {
     department: "Department of Metallurgical and Materials Engineering",
     shortDept: "Dept. of MME",
     institute: "National Institute of Technology Jamshedpur",
-    inCollaborationWith: "IIM Jamshedpur chapter and IIM Students Chapter of NIT Jamshedpur  & Society of metallurgical and Materials Engineering Students (SMES) , NIT Jamshedpur"
+    inCollaborationWith: "IIM Jamshedpur Chapter, IIM Students Chapter of NIT Jamshedpur & Society of Metallurgical and Materials Engineering Students (SMES), NIT Jamshedpur"
   },
   registrationFormUrl: "https://forms.gle/cFHKjGLonNiXDJx2A",
   websiteUrl: "https://metamap-nitjsr.vercel.app/",
@@ -434,13 +434,13 @@ export const SPEAKERS = [
     image: "/assets/Speakers/Dr Biplab hazra.jpeg"
   },
   {
-    name: "Anish Karmakar",
+    name: "Dr. Anish Karmakar",
     institution: "IIT Roorkee",
     category: "IITs",
     image: "/assets/Speakers/Anish Karmakar.jpeg"
   },
   {
-    name: "Subhas Ganguly",
+    name: "Dr. Subhas Ganguly",
     institution: "NIT Raipur",
     category: "NITs",
     image: "/assets/Speakers/Subhas Ganguly.jpeg"
